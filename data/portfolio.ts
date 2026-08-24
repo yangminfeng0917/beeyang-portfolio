@@ -763,6 +763,45 @@ export const portfolio: PortfolioItem[] = [
     ],
   },
 
+
+  // =========================================================
+  // 25 淨灘
+  // =========================================================
+  {
+    id: 25,
+    title: "淨灘活動紀錄",
+    category: "Video Production",
+    cover: "/portfolio/25-beach-cleanup.jpg",
+    slug: "beach-cleanup",
+    featured: true,
+    type: "video",
+
+    description:
+      "記錄淨灘活動現場，透過影像呈現參與者、活動過程與環境行動。",
+
+    contribution:
+      "腳本企劃、活動紀錄、拍攝與後期剪輯",
+
+    videos: [
+      {
+        platform: "youtube",
+        url: "https://www.youtube.com/embed/ZcOzr_kyUEQ",
+      },
+      {
+        platform: "youtube",
+        url: "https://www.youtube.com/embed/QTLBy9Wnt5A",
+      },
+      {
+        platform: "youtube",
+        url: "https://www.youtube.com/embed/mpEt7UZ7wwA",
+      },
+      {
+        platform: "youtube",
+        url: "https://www.youtube.com/embed/FhN02l6nOto",
+      },
+    ],
+  },
+
   // =========================================================
   // 21 阿嬤多謝
   // =========================================================
@@ -887,43 +926,6 @@ export const portfolio: PortfolioItem[] = [
     ],
   },
 
-  // =========================================================
-  // 25 淨灘
-  // =========================================================
-  {
-    id: 25,
-    title: "淨灘活動紀錄",
-    category: "Video Production",
-    cover: "/portfolio/25-beach-cleanup.jpg",
-    slug: "beach-cleanup",
-    featured: true,
-    type: "video",
-
-    description:
-      "記錄淨灘活動現場，透過影像呈現參與者、活動過程與環境行動。",
-
-    contribution:
-      "腳本企劃、活動紀錄、拍攝與後期剪輯",
-
-    videos: [
-      {
-        platform: "youtube",
-        url: "https://www.youtube.com/embed/ZcOzr_kyUEQ",
-      },
-      {
-        platform: "youtube",
-        url: "https://www.youtube.com/embed/QTLBy9Wnt5A",
-      },
-      {
-        platform: "youtube",
-        url: "https://www.youtube.com/embed/mpEt7UZ7wwA",
-      },
-      {
-        platform: "youtube",
-        url: "https://www.youtube.com/embed/FhN02l6nOto",
-      },
-    ],
-  },
 
   // =========================================================
   // 26 婚紗 Vlog
@@ -952,29 +954,52 @@ export const portfolio: PortfolioItem[] = [
   },
 
   // =========================================================
-  // 27 尋
+  // 37 書籍宣傳短影音
   // =========================================================
   {
-    id: 27,
-    title: "微電影《尋》",
+    id: 37,
+    title: "書籍宣傳短影音",
     category: "Video Production",
-    cover: "/portfolio/27-search.jpg",
-    slug: "search",
+
+    cover: "/portfolio/37-book-promotion-video.jpg",
+    slug: "book-promotion-video",
     featured: true,
     type: "video",
 
     description:
-      "以尋找與探索為主題的影像創作，透過影像敘事建立作品的情緒與故事。",
+      "以短影音形式進行書籍宣傳，透過精簡的影像節奏、視覺設計與內容編排，快速傳達書籍特色與核心資訊，提升社群平台上的觀看與宣傳效果。",
 
     contribution:
-      "場記、燈光",
-
-    award: "觀光局微電影比賽第三名",
+      "企劃發想、腳本撰寫、拍攝、剪輯、字幕設計",
 
     videos: [
       {
         platform: "youtube",
-        url: "https://www.youtube.com/embed/t0s9t--H7aM",
+        url: "https://www.youtube.com/embed/Xu0H0A9dGjM",
+      },
+      {
+        platform: "youtube",
+        url: "https://www.youtube.com/embed/Xq-X0j4L_kE",
+      },
+      {
+        platform: "youtube",
+        url: "https://www.youtube.com/embed/rIdC0UHDK1o",
+      },
+      {
+        platform: "facebook",
+        url: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Flinlindaddy%2Fvideos%2F555304997229751%2F&show_text=false&width=267&t=0",
+      },
+      {
+        platform: "facebook",
+        url: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Fshuweilin917%2Fvideos%2F2087001775072258%2F&show_text=false&width=267&t=0",
+      },
+      {
+        platform: "facebook",
+        url: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Flinlindaddy%2Fvideos%2F2958548917631208%2F&show_text=false&width=267&t=0",
+      },
+      {
+        platform: "facebook",
+        url: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Flin.shu.wei.660668%2Fvideos%2F603452422345273%2F&show_text=false&width=267&t=0",
       },
     ],
   },
@@ -1004,6 +1029,77 @@ export const portfolio: PortfolioItem[] = [
       },
     ],
   },
+
+
+  // =========================================================
+  // 38 學系招生宣傳片
+  // =========================================================
+  {
+    id: 38,
+    title: "學系招生宣傳片",
+    category: "Video Production",
+
+    cover: "/portfolio/38-department-promotion-video.jpg",
+    slug: "department-promotion-video",
+    featured: true,
+    type: "video",
+
+    description:
+      "透過影像呈現學系特色、學習環境與學生生活，以清楚且具吸引力的敘事方式，讓觀眾更了解學系內容與特色，作為招生宣傳與形象推廣使用。",
+
+    contribution:
+      "企劃發想、腳本撰寫、拍攝、剪輯、影像後製",
+
+    videos: [
+      {
+        platform: "youtube",
+        url: "https://www.youtube.com/embed/xFOOmrcHnCw",
+      },
+      {
+        platform: "youtube",
+        url: "https://www.youtube.com/embed/wxSm5gkKmTo",
+      },
+      {
+        platform: "youtube",
+        url: "https://www.youtube.com/embed/iFg_rrtNlng",
+      },
+      {
+        platform: "youtube",
+        url: "https://www.youtube.com/embed/QSffDLHfYPw",
+      },
+    ],
+  },
+
+
+  // =========================================================
+  // 27 尋
+  // =========================================================
+  {
+    id: 27,
+    title: "微電影《尋》",
+    category: "Video Production",
+    cover: "/portfolio/27-search.jpg",
+    slug: "search",
+    featured: true,
+    type: "video",
+
+    description:
+      "以尋找與探索為主題的影像創作，透過影像敘事建立作品的情緒與故事。",
+
+    contribution:
+      "場記、燈光",
+
+    award: "觀光局微電影比賽第三名",
+
+    videos: [
+      {
+        platform: "youtube",
+        url: "https://www.youtube.com/embed/t0s9t--H7aM",
+      },
+    ],
+  },
+
+
 
   // =========================================================
   // 29 媽媽的願望
