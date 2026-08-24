@@ -61,7 +61,6 @@ export const portfolio: PortfolioItem[] = [
     category: "Video Production",
     year: "2022–2026",
 
-    // ★ 首圖：沒有 -01
     cover: "/portfolio/01-radio-short-video.jpg",
 
     slug: "radio-short-video",
@@ -348,27 +347,13 @@ export const portfolio: PortfolioItem[] = [
       "整理不同時期製作的海報作品，涵蓋活動、校園、品牌與社群等不同類型的平面視覺設計。",
 
     gallery: [
-      {
-        image: "/portfolio/08-poster-design-01.jpg",
-      },
-      {
-        image: "/portfolio/08-poster-design-02.jpg",
-      },
-      {
-        image: "/portfolio/08-poster-design-03.jpg",
-      },
-      {
-        image: "/portfolio/08-poster-design-04.jpg",
-      },
-      {
-        image: "/portfolio/08-poster-design-05.jpg",
-      },
-      {
-        image: "/portfolio/08-poster-design-06.jpg",
-      },
-      {
-        image: "/portfolio/08-poster-design-07.jpg",
-      },
+      { image: "/portfolio/08-poster-design-01.jpg" },
+      { image: "/portfolio/08-poster-design-02.jpg" },
+      { image: "/portfolio/08-poster-design-03.jpg" },
+      { image: "/portfolio/08-poster-design-04.jpg" },
+      { image: "/portfolio/08-poster-design-05.jpg" },
+      { image: "/portfolio/08-poster-design-06.jpg" },
+      { image: "/portfolio/08-poster-design-07.jpg" },
     ],
   },
 
@@ -490,6 +475,12 @@ export const portfolio: PortfolioItem[] = [
         title: "Instagram",
       },
     ],
+
+    gallery: [
+      {
+        image: "/portfolio/13-goodnight-baby-01.jpg",
+      },
+    ],
   },
 
   // =========================================================
@@ -543,9 +534,6 @@ export const portfolio: PortfolioItem[] = [
       {
         image: "/portfolio/15-portrait-illustration-01.jpg",
       },
-      {
-        image: "/portfolio/15-portrait-illustration-02.jpg",
-      },
     ],
   },
 
@@ -593,59 +581,98 @@ export const portfolio: PortfolioItem[] = [
       "桃園鐵玫瑰音樂節、POP Radio 台慶演唱會等",
 
     gallery: [
+      { image: "/portfolio/17-concert-photography-01.JPG" },
+      { image: "/portfolio/17-concert-photography-02.JPG" },
+      { image: "/portfolio/17-concert-photography-03.JPG" },
+      { image: "/portfolio/17-concert-photography-04.JPG" },
+      { image: "/portfolio/17-concert-photography-05.JPG" },
+      { image: "/portfolio/17-concert-photography-06.JPG" },
+      { image: "/portfolio/17-concert-photography-07.JPG" },
+      { image: "/portfolio/17-concert-photography-08.JPG" },
+      { image: "/portfolio/17-concert-photography-09.JPG" },
+      { image: "/portfolio/17-concert-photography-10.JPG" },
+      { image: "/portfolio/17-concert-photography-11.JPG" },
+      { image: "/portfolio/17-concert-photography-12.JPG" },
+      { image: "/portfolio/17-concert-photography-13.JPG" },
+      { image: "/portfolio/17-concert-photography-14.JPG" },
+      { image: "/portfolio/17-concert-photography-15.JPG" },
+      { image: "/portfolio/17-concert-photography-16.JPG" },
+      { image: "/portfolio/17-concert-photography-17.JPG" },
+      { image: "/portfolio/17-concert-photography-18.JPG" },
+    ],
+  },
+
+  // =========================================================
+  // 34 人像攝影
+  // =========================================================
+  {
+    id: 34,
+    title: "人像攝影",
+    category: "Photography",
+    cover: "/portfolio/34-portrait-photography.jpg",
+    slug: "portrait-photography",
+    featured: true,
+    type: "image",
+
+    description:
+      "透過鏡頭捕捉人物自然的神情與個人特質，從構圖、光線到畫面氛圍，呈現每個人獨特的樣貌與故事。",
+
+    contribution:
+      "攝影企劃、現場拍攝、後期修圖",
+
+    gallery: [
       {
-        image: "/portfolio/17-concert-photography-01.JPG",
+        image: "/portfolio/34-portrait-photography-01.jpg",
       },
+    ],
+  },
+
+  // =========================================================
+  // 35 商品攝影
+  // =========================================================
+  {
+    id: 35,
+    title: "商品攝影",
+    category: "Photography",
+    cover: "/portfolio/35-product-photography.jpg",
+    slug: "product-photography",
+    featured: true,
+    type: "image",
+
+    description:
+      "透過模特、構圖與場景設計，強化商品的質感與視覺特色，讓產品不只是被記錄，也能更有效傳達品牌風格。",
+
+    contribution:
+      "拍攝企劃、場景安排、商品拍攝、後期修圖",
+
+    gallery: [
       {
-        image: "/portfolio/17-concert-photography-02.JPG",
+        image: "/portfolio/35-product-photography-01.jpg",
       },
+    ],
+  },
+
+  // =========================================================
+  // 36 情侶寫真
+  // =========================================================
+  {
+    id: 36,
+    title: "情侶寫真",
+    category: "Photography",
+    cover: "/portfolio/36-couple-photography.jpg",
+    slug: "couple-photography",
+    featured: true,
+    type: "image",
+
+    description:
+      "以自然互動為核心，記錄情侶之間最真實的相處與情感，透過畫面捕捉屬於兩人之間獨一無二的故事。",
+
+    contribution:
+      "拍攝企劃、現場引導、攝影拍攝、構圖設計、後期修圖",
+
+    gallery: [
       {
-        image: "/portfolio/17-concert-photography-03.JPG",
-      },
-      {
-        image: "/portfolio/17-concert-photography-04.JPG",
-      },
-      {
-        image: "/portfolio/17-concert-photography-05.JPG",
-      },
-      {
-        image: "/portfolio/17-concert-photography-06.JPG",
-      },
-      {
-        image: "/portfolio/17-concert-photography-07.JPG",
-      },
-      {
-        image: "/portfolio/17-concert-photography-08.JPG",
-      },
-      {
-        image: "/portfolio/17-concert-photography-09.JPG",
-      },
-      {
-        image: "/portfolio/17-concert-photography-10.JPG",
-      },
-      {
-        image: "/portfolio/17-concert-photography-11.JPG",
-      },
-      {
-        image: "/portfolio/17-concert-photography-12.JPG",
-      },
-      {
-        image: "/portfolio/17-concert-photography-13.JPG",
-      },
-      {
-        image: "/portfolio/17-concert-photography-14.JPG",
-      },
-      {
-        image: "/portfolio/17-concert-photography-15.JPG",
-      },
-      {
-        image: "/portfolio/17-concert-photography-16.JPG",
-      },
-      {
-        image: "/portfolio/17-concert-photography-17.JPG",
-      },
-      {
-        image: "/portfolio/17-concert-photography-18.JPG",
+        image: "/portfolio/36-couple-photography-01.jpg",
       },
     ],
   },
@@ -743,7 +770,6 @@ export const portfolio: PortfolioItem[] = [
     id: 21,
     title: "微電影《阿嬤,多謝》",
     category: "Video Production",
-
     cover: "/portfolio/21-a-ma-multi.jpg",
     slug: "grandma-thank-you",
     featured: true,
@@ -772,7 +798,6 @@ export const portfolio: PortfolioItem[] = [
     id: 22,
     title: "《下一步,然後呢》",
     category: "Video Production",
-
     cover: "/portfolio/22-next-step.jpg",
     slug: "next-step",
     featured: true,
@@ -813,7 +838,6 @@ export const portfolio: PortfolioItem[] = [
     id: 23,
     title: "動畫《搶救北極熊大作戰》",
     category: "Video Production",
-
     cover: "/portfolio/23-save-polar-bears.jpg",
     slug: "save-polar-bear",
     featured: true,
@@ -842,7 +866,6 @@ export const portfolio: PortfolioItem[] = [
     id: 24,
     title: "《爸爸の味道》",
     category: "Video Production",
-
     cover: "/portfolio/24-dad-flavor.jpg",
     slug: "dad-taste",
     featured: true,
@@ -871,7 +894,6 @@ export const portfolio: PortfolioItem[] = [
     id: 25,
     title: "淨灘活動紀錄",
     category: "Video Production",
-
     cover: "/portfolio/25-beach-cleanup.jpg",
     slug: "beach-cleanup",
     featured: true,
@@ -910,7 +932,6 @@ export const portfolio: PortfolioItem[] = [
     id: 26,
     title: "婚紗拍攝紀錄 Vlog",
     category: "Video Production",
-
     cover: "/portfolio/26-wedding-vlog.jpg",
     slug: "wedding-vlog",
     featured: true,
@@ -937,7 +958,6 @@ export const portfolio: PortfolioItem[] = [
     id: 27,
     title: "微電影《尋》",
     category: "Video Production",
-
     cover: "/portfolio/27-search.jpg",
     slug: "search",
     featured: true,
@@ -948,7 +968,7 @@ export const portfolio: PortfolioItem[] = [
 
     contribution:
       "場記、燈光",
-      
+
     award: "觀光局微電影比賽第三名",
 
     videos: [
@@ -966,7 +986,6 @@ export const portfolio: PortfolioItem[] = [
     id: 28,
     title: "迎新宿營回顧 SDE",
     category: "Video Production",
-
     cover: "/portfolio/28-orientation-sde.jpg",
     slug: "camp-sde",
     featured: true,
@@ -993,7 +1012,6 @@ export const portfolio: PortfolioItem[] = [
     id: 29,
     title: "微電影《媽媽的願望》",
     category: "Video Production",
-
     cover: "/portfolio/29-mom-wish.jpg",
     slug: "mom-wish",
     featured: true,
@@ -1022,7 +1040,6 @@ export const portfolio: PortfolioItem[] = [
     id: 30,
     title: "《又見面了，地球》",
     category: "Video Production",
-
     cover: "/portfolio/30-see-you-earth.jpg",
     slug: "hello-earth",
     featured: true,
@@ -1049,7 +1066,6 @@ export const portfolio: PortfolioItem[] = [
     id: 31,
     title: "紀錄片《原生》",
     category: "Video Production",
-
     cover: "/portfolio/31-original.jpg",
     slug: "origin",
     featured: true,
@@ -1078,7 +1094,6 @@ export const portfolio: PortfolioItem[] = [
     id: 32,
     title: "《大國民學測》節目影片",
     category: "Video Production",
-
     cover: "/portfolio/32-national-exam-program.jpg",
     slug: "national-test-video",
     featured: true,
@@ -1121,7 +1136,6 @@ export const portfolio: PortfolioItem[] = [
     id: 33,
     title: "生態導覽活動紀錄",
     category: "Video Production",
-
     cover: "/portfolio/33-ecology-tour.jpg",
     slug: "ecology-tour",
     featured: true,
@@ -1140,4 +1154,6 @@ export const portfolio: PortfolioItem[] = [
       },
     ],
   },
+
+
 ];

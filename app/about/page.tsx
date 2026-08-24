@@ -243,7 +243,7 @@ export default function AboutPage() {
 
           {/* =====================================================
               Mobile Horizontal Cards
-          ===================================================== */}
+          ====================================================== */}
 
           <div className="-mx-5 mt-4 overflow-x-auto px-5 md:hidden">
             <div className="flex w-max gap-2.5 pb-1">
@@ -252,31 +252,31 @@ export default function AboutPage() {
                 title="廣播企劃"
                 result="廣播金鐘「企劃編撰獎」入圍肯定"
                 image="/images/about-broadcast.jpg"
-                description="參與廣播節目企劃與內容製作，累積節目企劃發想、文字撰寫與專案執行經驗。"
+                description="2025廣播金鐘60，以節目《POP最正點》入圍企劃編撰獎。協助企劃書發想、節目視覺設計、企劃書排版編輯製作，主持人為林書煒。"
                 mobile
               />
 
               <AbilityCard
                 title="攝影修圖"
-                result="活動、演唱會與品牌影像拍攝及後期製作"
+                result="各大活動、演唱會官方攝影編修"
                 image="/images/about-photo.jpg"
-                description="累積活動紀錄、演唱會與人像攝影經驗，從現場拍攝到後期修圖，完整完成影像呈現。"
+                description="曾參與各種攝影工作，如Hito流行音樂獎照片編修、POP Radio台慶演唱會攝影、桃園鐵玫瑰音樂節攝影，另外拍攝歌手團體通告宣傳照，包含陳奕迅、李連杰、任賢齊等藝人。"
                 mobile
               />
 
               <AbilityCard
                 title="拍攝剪輯"
-                result="POP Radio 社群超過 100 支短影音製作"
+                result="短影音一手包辦、獨立製作完成"
                 image="/images/about-video.jpg"
-                description="從企劃發想、拍攝到後期剪輯皆能獨立完成，具備完整的影音製作與社群內容執行能力。"
+                description="負責電台社群平台經營、活動節目宣傳與通告宣傳等企劃，從發想、拍攝到剪輯皆能獨立完成。合作拍攝包含Ozone、幻藍小熊、黃挺瑋、陳華等歌手與團體。"
                 mobile
               />
 
               <AbilityCard
-                title="溝通領導力"
+                title="溝通領導"
                 result="團隊協作、活動籌備與專案執行"
                 image="/images/about-leadership.jpg"
-                description="曾參與畢業展籌備與團隊管理，負責活動規劃、進度管理及跨組溝通，培養完整的團隊執行能力。"
+                description="曾擔任總召，帶領企劃、設計、公關媒宣等組別共50人完成專案，負責協調各幹部籌備工作、年度行事規劃、組織章程與幹部會議，並統籌畢籌會相關事宜。"
                 mobile
               />
 
@@ -285,7 +285,7 @@ export default function AboutPage() {
 
           {/* =====================================================
               Desktop Cards
-          ===================================================== */}
+          ====================================================== */}
 
           <div className="mt-7 hidden gap-5 md:grid md:grid-cols-2">
 
@@ -293,28 +293,28 @@ export default function AboutPage() {
               title="廣播企劃"
               result="廣播金鐘「企劃編撰獎」入圍肯定"
               image="/images/about-broadcast.jpg"
-              description="參與廣播節目企劃與內容製作，累積節目企劃發想、文字撰寫與專案執行經驗。"
+              description="2025廣播金鐘60，以節目《POP最正點》入圍企劃編撰獎。協助企劃書發想、節目視覺設計、企劃書排版編輯製作，主持人為林書煒。"
             />
 
             <AbilityCard
               title="攝影修圖"
-              result="活動、演唱會與品牌影像拍攝及後期製作"
+              result="各大活動、演唱會官方攝影編修"
               image="/images/about-photo.jpg"
-              description="累積活動紀錄、演唱會與人像攝影經驗，從現場拍攝到後期修圖，完整完成影像呈現。"
+              description="曾參與各種攝影工作，如Hito流行音樂獎照片編修、POP Radio台慶演唱會攝影、桃園鐵玫瑰音樂節攝影，另外拍攝歌手團體通告宣傳照，包含陳奕迅、李連杰、任賢齊等藝人。"
             />
 
             <AbilityCard
               title="拍攝剪輯"
-              result="POP Radio 社群超過 100 支短影音製作"
+              result="短影音一手包辦、獨立製作完成"
               image="/images/about-video.jpg"
-              description="從企劃發想、拍攝到後期剪輯皆能獨立完成，具備完整的影音製作與社群內容執行能力。"
+              description="負責電台社群平台經營、活動節目宣傳與通告宣傳等企劃，從發想、拍攝到剪輯皆能獨立完成。合作拍攝包含Ozone、幻藍小熊、黃挺瑋、陳華等歌手與團體。"
             />
 
             <AbilityCard
-              title="溝通領導力"
+              title="溝通領導"
               result="團隊協作、活動籌備與專案執行"
               image="/images/about-leadership.jpg"
-              description="曾參與畢業展籌備與團隊管理，負責活動規劃、進度管理及跨組溝通，培養完整的團隊執行能力。"
+              description="曾擔任總召，帶領企劃、設計、公關媒宣等組別共50人完成專案，負責協調各幹部籌備工作、年度行事規劃、組織章程與幹部會議，並統籌畢籌會相關事宜。"
             />
 
           </div>
@@ -500,13 +500,10 @@ function AbilityCard({
       {/* Content */}
       <div className="p-4 md:p-7">
 
-        <h3 className="text-sm font-semibold leading-6 text-[#111111] md:text-lg md:leading-relaxed">
-          <span>{title}</span>
-
-          <span className="mx-1.5 md:mx-2">/</span>
-
-          <span>{result}</span>
-        </h3>
+       <h3 className="text-sm font-semibold leading-6 text-[#111111] md:text-lg md:leading-relaxed">
+  <span>【{title}】</span>
+  <span>{result}</span>
+</h3>
 
         <p className="mt-2 text-[10px] leading-5 text-gray-500 md:mt-4 md:text-sm md:leading-7">
           {description}
