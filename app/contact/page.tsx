@@ -135,7 +135,7 @@ export default function ContactPage() {
 
                 {/* Instagram */}
                 <a
-                  href="https://www.instagram.com/yangbee_ai/"
+                  href="https://www.instagram.com/ybee_design/"
                   target="_blank"
                   rel="noreferrer"
                   className="
@@ -159,7 +159,7 @@ export default function ContactPage() {
                     </p>
 
                     <p className="mt-2 text-lg">
-                      @yangbee_ai
+                      @ybee_design
                     </p>
 
                   </div>
