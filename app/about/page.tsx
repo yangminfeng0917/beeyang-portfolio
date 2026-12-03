@@ -250,9 +250,11 @@ export default function AboutPage() {
 
               <AbilityCard
                 title="廣播企劃"
-                result="廣播金鐘「企劃編撰獎」入圍肯定"
+                result="連續兩年入圍廣播金鐘，奪下「企劃編撰獎」"
                 image="/images/about-broadcast.jpg"
-                description="2025廣播金鐘60，以節目《POP最正點》入圍企劃編撰獎。協助企劃書發想、節目視覺設計、企劃書排版編輯製作，主持人為林書煒。"
+                description="連續兩年以廣播節目企劃作品獲得廣播金鐘獎肯定。2025年以節目《POP最正點》入圍「企劃編撰獎」；2026年於第61屆廣播金鐘獎再度獲得肯定，成功奪下「企劃編撰獎」。
+
+從節目企劃發想、企劃書撰寫，到視覺設計與編排製作，完整參與節目企劃的創意發展與成果呈現。"
                 mobile
               />
 
@@ -291,9 +293,11 @@ export default function AboutPage() {
 
             <AbilityCard
               title="廣播企劃"
-              result="廣播金鐘「企劃編撰獎」入圍肯定"
+              result="連續兩年入圍廣播金鐘，奪下「企劃編撰獎」"
               image="/images/about-broadcast.jpg"
-              description="2025廣播金鐘60，以節目《POP最正點》入圍企劃編撰獎。協助企劃書發想、節目視覺設計、企劃書排版編輯製作，主持人為林書煒。"
+              description="連續兩年以廣播節目企劃作品獲得廣播金鐘獎肯定。2025年以節目《POP最正點》入圍「企劃編撰獎」；2026年於第61屆廣播金鐘獎再度獲得肯定，成功奪下「企劃編撰獎」。
+
+從節目企劃發想、企劃書撰寫，到視覺設計與編排製作，完整參與節目企劃的創意發展與成果呈現。"
             />
 
             <AbilityCard
@@ -333,9 +337,9 @@ export default function AboutPage() {
           <div className="grid grid-cols-4 border-t border-zinc-200 md:hidden">
 
             <Highlight
-              number="2025"
+              number="2026"
               title="廣播金鐘獎"
-              description="「企劃編撰獎」入圍"
+              description="「企劃編撰獎」獲獎"
             />
 
             <Highlight
@@ -364,7 +368,7 @@ export default function AboutPage() {
 
             <div className="border-b border-zinc-200 py-5 md:border-b-0 md:border-r md:py-5 md:pr-6">
               <p className="text-2xl font-semibold tracking-tight md:text-4xl">
-                2025
+                2026
               </p>
 
               <h3 className="mt-1.5 text-xs font-semibold md:mt-3 md:text-sm">
@@ -372,7 +376,7 @@ export default function AboutPage() {
               </h3>
 
               <p className="mt-0.5 text-[10px] leading-5 text-gray-500 md:mt-1 md:text-xs md:leading-6">
-                「企劃編撰獎」入圍
+                「企劃編撰獎」獲獎
               </p>
             </div>
 

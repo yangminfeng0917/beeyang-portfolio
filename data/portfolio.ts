@@ -52,6 +52,32 @@ export type PortfolioItem = {
 };
 
 export const portfolio: PortfolioItem[] = [
+
+
+{
+  id: 39,
+  title: "第61屆廣播金鐘獎",
+  category: "Project Planning",
+  year: "2026",
+  cover: "/portfolio/39-golden-bell-awards.jpg",
+  slug: "61st-golden-bell-awards",
+  featured: true,
+  description:
+    "以廣播節目企劃為核心，從內容發想到企劃架構整理，結合視覺設計與企劃書編排，將節目理念轉化為完整且具識別度的提案成果。透過企劃內容與視覺呈現，展現廣播節目的創意發想、內容規劃及整體執行思維，並於第61屆廣播金鐘獎獲得企劃編撰獎肯定。",
+  contribution:
+    "廣播節目企劃發想、內容架構規劃、企劃書撰寫、視覺設計與編排、相關成果整理。",
+  role: "企劃編撰",
+  award: "第61屆廣播金鐘獎｜企劃編撰獎",
+  type: "video",
+  youtube: "https://www.youtube.com/embed/iW5EK16asio",
+  videos: [
+    {
+      platform: "youtube",
+      url: "https://www.youtube.com/embed/iW5EK16asio",
+      title: "第61屆廣播金鐘獎－企劃編撰獎"
+    }
+  ]
+},
   // =========================================================
   // 01 電台短影音
   // =========================================================
@@ -1250,6 +1276,7 @@ export const portfolio: PortfolioItem[] = [
       },
     ],
   },
+
 
 
 ];
