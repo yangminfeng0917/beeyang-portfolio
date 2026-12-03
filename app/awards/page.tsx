@@ -79,6 +79,15 @@ export default function AwardsPage() {
 
           <div className="border-t border-zinc-200">
 
+            {/* 2026 */}
+            <AwardItem
+              year="2026"
+              title="第61屆廣播金鐘獎"
+              award="企劃編撰獎 獲獎"
+              organizer="文化部"
+              video="https://www.youtube.com/watch?v=iW5EK16asio"
+            />
+
             {/* 2025 */}
             <AwardItem
               year="2025"
